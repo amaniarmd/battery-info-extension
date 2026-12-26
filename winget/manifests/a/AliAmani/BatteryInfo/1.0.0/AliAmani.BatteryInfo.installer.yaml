@@ -20,6 +20,9 @@ NestedInstallerFiles:
 Installers:
   - Architecture: x64
     InstallerUrl: https://github.com/amaniarmd/battery-info-extension/releases/download/v1.0.0/BatteryInfo-1.0.0-win-x64.zip
-    InstallerSha256: DAE48352ACA29AB14CB21FACA99F8ED14308339F9B22FAD5B38862BD083484F9
+    InstallerSha256: DFA8C3A6BD07E8659EC2EA7687D1B9D0F06FD6B340ADD6698D9F46B1302BA458
+  - Architecture: arm64
+    InstallerUrl: https://github.com/amaniarmd/battery-info-extension/releases/download/v1.0.0/BatteryInfo-1.0.0-win-arm64.zip
+    InstallerSha256: 2017402817FC43BBAEB17815A4D61BE398904001818A8512D3178F9E800A813B
 ManifestType: installer
 ManifestVersion: 1.9.0
