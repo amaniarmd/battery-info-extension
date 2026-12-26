@@ -49,6 +49,19 @@ Then open **Command Palette** (`Win + Alt + Space`), run **Reload Command Palett
 2. Update the `InstallerUrl` and `InstallerSha256` values in `winget/manifests/.../*.installer.yaml` if they change for a new release.
 3. Submit the manifests to [`microsoft/winget-pkgs`](https://github.com/microsoft/winget-pkgs) via PR (keeping the `windows-commandpalette-extension` tag so Command Palette indexes it automatically).
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+### Team roles
+
+- **Committers and reviewers:** [Ali Amani (@amaniarmd)](https://github.com/amaniarmd)
+- **Approvers:** [Ali Amani (@amaniarmd)](https://github.com/amaniarmd)
+
+### Privacy policy
+
+This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.
+
 ## Uninstall
 
 ```powershell

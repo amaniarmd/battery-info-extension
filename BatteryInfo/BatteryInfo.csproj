@@ -13,8 +13,11 @@
     <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
     <Platforms>x64;ARM64</Platforms>
 
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
+    <Product>Battery Info</Product>
+    <AssemblyTitle>Battery Info</AssemblyTitle>
     <Authors>Ali Amani</Authors>
+    <Company>Ali Amani</Company>
     <Description>PowerToys Command Palette extension showing laptop battery health, cycle count, design vs. full-charge capacity, and laptop model.</Description>
 
     <Nullable>enable</Nullable>
