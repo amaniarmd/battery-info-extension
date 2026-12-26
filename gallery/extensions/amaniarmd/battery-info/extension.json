@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "amaniarmd.battery-info",
+  "title": "Battery Info",
+  "shortDescription": "Check laptop battery health, cycle count, full vs. design capacity, live charge status, and laptop model.",
+  "description": "A lightweight PowerToys Command Palette extension that displays your laptop's battery health percentage, wear level, charge cycle count, full-charge vs. design capacity (mWh), live AC/battery charge status, and laptop model/SKU directly inside Command Palette.\n\nIncludes multi-battery support, one-click value copy, live refresh, copy full summary, and one-click generation/opening of Windows powercfg battery-report.html.",
+  "author": {
+    "name": "Ali Amani",
+    "url": "https://github.com/amaniarmd"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/amaniarmd/battery-info-extension",
+  "tags": ["battery", "battery-health", "cycle-count", "laptop", "hardware"],
+  "categories": ["utilities-and-tools"],
+  "installSources": [
+    {
+      "type": "winget",
+      "id": "AliAmani.BatteryInfo"
+    }
+  ],
+  "listed": true
+}
