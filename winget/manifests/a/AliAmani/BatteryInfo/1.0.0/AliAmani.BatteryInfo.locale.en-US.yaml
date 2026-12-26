@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+
+PackageIdentifier: AliAmani.BatteryInfo
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: Ali Amani
+PublisherUrl: https://github.com/OWNER
+PackageName: Battery Info
+PackageUrl: https://github.com/OWNER/BatteryInfoCmdPal
+License: MIT
+LicenseUrl: https://github.com/OWNER/BatteryInfoCmdPal/blob/main/LICENSE
+ShortDescription: PowerToys Command Palette extension showing laptop battery health, cycle count, capacity, and laptop model.
+Description: |-
+  A lightweight PowerToys Command Palette extension that displays your laptop's
+  battery health percentage, wear level, charge cycle count, full-charge vs.
+  design capacity (mWh), live charge status, and laptop model/SKU directly
+  inside Command Palette, with one-click copy and HTML report generation.
+Tags:
+  - windows-commandpalette-extension
+  - powertoys
+  - command-palette
+  - battery
+  - battery-health
+  - cycle-count
+ReleaseNotesUrl: https://github.com/OWNER/BatteryInfoCmdPal/releases/tag/v1.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0

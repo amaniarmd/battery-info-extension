@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+release/
+*.user
+*.suo
+*.pdb
+*.msix
+*.msixbundle
+.vs/
+.vscode/
