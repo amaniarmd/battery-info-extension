@@ -45,10 +45,9 @@ Then open **Command Palette** (`Win + Alt + Space`), run **Reload Command Palett
 
 ## Publishing
 
-1. Push this repository to GitHub (replace `OWNER/REPO` placeholders in `winget/` manifests and this README).
-2. Create and push a version tag such as `v1.0.0` — `.github/workflows/release.yml` builds `win-x64` and `win-arm64` archives and uploads them to the GitHub Release along with SHA-256 hashes.
-3. Update the `InstallerUrl` and `InstallerSha256` values in `winget/manifests/.../*.installer.yaml` (using the `release/` zip hash).
-4. Submit the manifests to [`microsoft/winget-pkgs`](https://github.com/microsoft/winget-pkgs) via PR (keeping the `windows-commandpalette-extension` tag so Command Palette indexes it automatically).
+1. Push a version tag such as `v1.0.0` — `.github/workflows/release.yml` builds `win-x64` and `win-arm64` archives and uploads them to the GitHub Release along with SHA-256 hashes.
+2. Update the `InstallerUrl` and `InstallerSha256` values in `winget/manifests/.../*.installer.yaml` if they change for a new release.
+3. Submit the manifests to [`microsoft/winget-pkgs`](https://github.com/microsoft/winget-pkgs) via PR (keeping the `windows-commandpalette-extension` tag so Command Palette indexes it automatically).
 
 ## Uninstall
 

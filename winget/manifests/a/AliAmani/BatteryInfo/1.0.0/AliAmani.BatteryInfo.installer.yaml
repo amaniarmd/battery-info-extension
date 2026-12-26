@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
 
 # NOTE: Before submitting a PR to microsoft/winget-pkgs:
-# 1. Replace OWNER/BatteryInfoCmdPal with your actual GitHub repository.
+# 1. Replace amaniarmd/battery-info-extension if you fork this repository.
 # 2. For automatic Command Palette registration via WinGet, package a signed .msix
 #    (InstallerType: msix, with SignatureSha256 and PackageFamilyName) or an installer
 #    that runs Add-AppxPackage -Register AppxManifest.xml.
@@ -19,7 +19,7 @@ NestedInstallerFiles:
     PortableCommandAlias: batteryinfo
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/OWNER/BatteryInfoCmdPal/releases/download/v1.0.0/BatteryInfo-1.0.0-win-x64.zip
+    InstallerUrl: https://github.com/amaniarmd/battery-info-extension/releases/download/v1.0.0/BatteryInfo-1.0.0-win-x64.zip
     InstallerSha256: DAE48352ACA29AB14CB21FACA99F8ED14308339F9B22FAD5B38862BD083484F9
 ManifestType: installer
 ManifestVersion: 1.9.0

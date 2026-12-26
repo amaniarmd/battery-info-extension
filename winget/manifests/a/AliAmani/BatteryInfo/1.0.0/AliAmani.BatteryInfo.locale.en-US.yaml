@@ -4,11 +4,11 @@ PackageIdentifier: AliAmani.BatteryInfo
 PackageVersion: 1.0.0
 PackageLocale: en-US
 Publisher: Ali Amani
-PublisherUrl: https://github.com/OWNER
+PublisherUrl: https://github.com/amaniarmd
 PackageName: Battery Info
-PackageUrl: https://github.com/OWNER/BatteryInfoCmdPal
+PackageUrl: https://github.com/amaniarmd/battery-info-extension
 License: MIT
-LicenseUrl: https://github.com/OWNER/BatteryInfoCmdPal/blob/main/LICENSE
+LicenseUrl: https://github.com/amaniarmd/battery-info-extension/blob/main/LICENSE
 ShortDescription: PowerToys Command Palette extension showing laptop battery health, cycle count, capacity, and laptop model.
 Description: |-
   A lightweight PowerToys Command Palette extension that displays your laptop's
@@ -22,6 +22,6 @@ Tags:
   - battery
   - battery-health
   - cycle-count
-ReleaseNotesUrl: https://github.com/OWNER/BatteryInfoCmdPal/releases/tag/v1.0.0
+ReleaseNotesUrl: https://github.com/amaniarmd/battery-info-extension/releases/tag/v1.0.0
 ManifestType: defaultLocale
 ManifestVersion: 1.9.0
